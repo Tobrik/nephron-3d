@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ru">
+<head>
+ <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="data:,">
+ <title>Почки. Путь воды в организме</title>
+ <meta name="description" content="Интерактивная модель почки. Проследите путь воды из крови в нефрон и обратно, измените действие АДГ и сравните три пробы мочи.">
+ <meta name="theme-color" content="#10080c">
+ <style>/*STYLES*/</style>
+</head>
+<body>
+<div class="space" aria-hidden="true"><div class="plasma"></div><div class="cold"></div><div id="dust"></div></div>
+<div id="cells" aria-hidden="true"></div>
+<div id="camera" aria-hidden="true"></div>
+<div id="tags"></div>
+<div id="handle" aria-hidden="true"></div>
+<header>
+ <button id="home" aria-label="В начало"><svg width="45" height="44" viewBox="0 0 48 46"><g stroke="currentColor" stroke-width="2.65" fill="none" stroke-linecap="round"><path d="M19 38C-4 41 0 5 14 6c7 0 9 7 4 12-7 6 0 13 2 9M29 38C52 41 48 5 34 6c-7 0-9 7-4 12 7 6 0 13-2 9"/><path d="M14 12c-7 5-7 18 2 20M34 12c7 5 7 18-2 20M24 21v20"/></g></svg></button>
+ <nav aria-label="Навигация"><button data-to="1">Строение</button><button data-to="3">Фильтрация</button><button data-to="6">Водный баланс</button><button data-to="9">Задача</button><button data-to="10">Лечение</button></nav>
+ <aside>
+ <button id="full" aria-label="На весь экран" title="На весь экран (F)"><svg viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M9 20H4v-5m11 5h5v-5"/></svg></button>
+ <button id="menu" aria-label="Меню" title="Меню (M)"><svg viewBox="0 0 24 24"><path d="M2 9H22M2 15H22"/></svg></button>
+ </aside>
+ </header>
+<main>
+<section id="intro">
+ <h1 aria-label="Почки"><span>П</span><span>О</span><span>Ч</span><span>К</span><span>И</span></h1>
+ <div class="heroBottom"><div class="question">Как почки сохраняют воду?</div>
+ <button data-to="1" class="explore" aria-label="Начать исследование"><i></i><span>Прокрутите вниз</span></button></div>
+</section>
+</main>
+<div id="dialog" hidden><section><button id="close" aria-label="Закрыть" title="Закрыть (Esc)"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></svg></button><div id="panel"></div></section></div>
+<div id="progress" aria-hidden="true"></div>
+<script>/*CODE*/</script>
+</body></html>
